@@ -8,6 +8,9 @@ The project's objectives for 2024 revolve around optimizing user experience and 
 
 
 Student names: Tiana Ye & Ella Primeau
+
 Customer name: Timothy Lethbridge
+
 Customer affiliation: University of Ottawa
+
 Customer email: timothy.lethbridge@uottawa.ca
