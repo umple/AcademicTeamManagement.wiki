@@ -7,7 +7,7 @@ The Academic Team Management system is designed to automate many of the faciliti
 The project's objectives for 2024 revolve around optimizing user experience and system maintainability. This includes making administrative tasks more intuitive, and addressing any user-experience issues comprehensively. The agile nature of the project allows for adaptability to emerging constraints and challenges. The system shall strive to provide reporting capabilities and the ability to export the database to spreadsheets for backup and analysis purposes.
 
 
-Student names: Tiana Ye & Ella Primeau
+Student names: Tiana Ye, Ella Primeau & Fatameh Omidi
 
 Customer name: Timothy Lethbridge
 
