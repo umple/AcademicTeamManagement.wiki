@@ -1,4 +1,4 @@
-# Client Meeting Feb 15, 2024
+# Feb 15, 2024
 
 ### Things Done
 * There was an issue with Docker image, where it specified using Python 3.8.18 to create the virtual environment. However, dependencies loaded required Python 3.9, leading to compatability errors. server/Dockerfile was updated to utilize Python 3.9.
@@ -11,7 +11,7 @@
 * Include single button to download and import all data easily into Excel with organized tabs.
 
 
-# Client Meeting Feb 1, 2024
+# Feb 1, 2024
 
 ### Things Done
 * Investigated node dependencies of client.
@@ -38,7 +38,7 @@
 
 
 
-# Client Meeting Jan 25, 2024
+# Jan 25, 2024
 
 ### Things Done
 * Survey created for feedback https://forms.gle/gUCgYxQfs6aJpfBT9.
@@ -65,7 +65,7 @@
 
 
 
-# Initial Client Meeting Jan 18, 2024
+# Jan 18, 2024
 
 ### Project Overview
 * The Academic Teams Management project is open-source and is hosted on Github
