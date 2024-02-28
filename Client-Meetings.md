@@ -1,3 +1,8 @@
+# Feb 22, 2024
+
+### Things Done
+* 
+
 # Feb 15, 2024
 
 ### Things Done
@@ -10,6 +15,10 @@
 ### Notes
 * Include single button to download and import all data easily into Excel with organized tabs.
 
+### Things to Do
+* Complete import/export function.
+* Make changes to login page and student homepage.
+* Create function to remove students from groups.
 
 # Feb 1, 2024
 
