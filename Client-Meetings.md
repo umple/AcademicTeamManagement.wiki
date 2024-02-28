@@ -1,7 +1,19 @@
+# Feb 29, 2024
+
 # Feb 22, 2024
 
 ### Things Done
-* 
+* Global import/export button created (not completed).
+* Mockups created and presented to client.
+
+### Notes
+* Don't allow profs to import extra columns.
+* Test on different operating systems and devices.
+
+### Things to Do
+* Complete global import/export button.
+* Make changes to login page and student homepage.
+* Create function to remove students from groups.
 
 # Feb 15, 2024
 
@@ -16,9 +28,10 @@
 * Include single button to download and import all data easily into Excel with organized tabs.
 
 ### Things to Do
-* Complete import/export function.
-* Make changes to login page and student homepage.
+* Create import/export function. 
+* Create mockups for UI changes.
 * Create function to remove students from groups.
+
 
 # Feb 1, 2024
 
