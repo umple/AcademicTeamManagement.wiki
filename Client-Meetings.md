@@ -1,4 +1,16 @@
 # Feb 29, 2024
+### Things Done
+* Export done, import not completed.
+* Deleting/adding students to groups started.
+* Login page + student homepage ui changes made.
+### Notes
+* number/code of group should be automatically assigned.
+* deleting/adding students should be more intuitive.
+### Things to Do
+* Polish architecture diagram.
+* work on importing data. 
+* work on deleting/adding students.
+* change language setting button.
 
 # Feb 22, 2024
 
