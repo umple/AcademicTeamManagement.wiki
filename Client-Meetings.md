@@ -1,3 +1,17 @@
+# Mar 7, 2024
+### Things Done
+* Architecture diagram completed [here](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture).
+* Dependabot critical warnings addressed.
+* ui homepages of all roles updated.
+### Notes
+* test each other's work for edge cases.
+* when searching for students, add search for student # as well as searching by name.
+### Things to Do
+* work on importing data. 
+* work on deleting/adding students.
+* archive documents in code to wiki.
+* change language setting button.
+
 # Feb 29, 2024
 ### Things Done
 * Export done, import not completed.
@@ -11,6 +25,7 @@
 * work on importing data. 
 * work on deleting/adding students.
 * change language setting button.
+* add ui changes to homepages of all roles.
 
 # Feb 22, 2024
 
