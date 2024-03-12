@@ -10,9 +10,7 @@ Docs
 
 > [General](https://github.com/umple/AcademicTeamManagement/wiki/General)
 
-> Information
-
-> > [How to Create a Class List](https://github.com/umple/AcademicTeamManagement/wiki/How-to-Create-a-Class-List)
+> [How to Create a Class List](https://github.com/umple/AcademicTeamManagement/wiki/How-to-Create-a-Class-List)
 
 > [Progress](https://github.com/umple/AcademicTeamManagement/wiki/progress-README)
 
