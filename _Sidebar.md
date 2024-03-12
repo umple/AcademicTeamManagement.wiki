@@ -1,26 +1,20 @@
 # ARCHIVE
 
 Docs
-> Design
 
-> > [README](https://github.com/umple/AcademicTeamManagement/wiki/Design)
+> [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
-> Devops
-> > [README](https://github.com/umple/AcademicTeamManagement/wiki/Devops)
+> [Devops](https://github.com/umple/AcademicTeamManagement/wiki/Devops)
 
 > > [RELEASE](https://github.com/umple/AcademicTeamManagement/wiki/Devops-Release) 
 
-> General
-
-> > [README](https://github.com/umple/AcademicTeamManagement/wiki/General)
+> [General](https://github.com/umple/AcademicTeamManagement/wiki/General)
 
 > Information
 
 > > [How to Create a Class List](https://github.com/umple/AcademicTeamManagement/wiki/How-to-Create-a-Class-List)
 
-> Progress
-
-> > [README](https://github.com/umple/AcademicTeamManagement/wiki/progress-README)
+> [Progress](https://github.com/umple/AcademicTeamManagement/wiki/progress-README)
 
 > > [Meetings](https://github.com/umple/AcademicTeamManagement/wiki/Meetings)
 
@@ -32,6 +26,29 @@ Project Management
 
 > > Deliverable 1
 
-> > > Andre Pitch
+> > > [Andre Pitch](https://github.com/umple/AcademicTeamManagement/files/14567015/shape-up.pdf)
 
-> > > > [shape-up.pdf](https://github.com/umple/AcademicTeamManagement/files/14567015/shape-up.pdf)
+> > > [Caroline Pitch](https://github.com/umple/AcademicTeamManagement/files/14576564/SEG4105_Deliverable1_7691410.pdf)
+
+> > > [Laith Pitch](https://github.com/umple/AcademicTeamManagement/files/14576571/Deliverable1LaithGrira.pdf)
+
+> > Deliverable 2
+
+> > > [Changelog](https://github.com/umple/AcademicTeamManagement/wiki/Changelog)
+
+> > > [The Bet - Meeting Minutes](https://github.com/umple/AcademicTeamManagement/wiki/The-Bet-%E2%80%90-Meeting-Minutes)
+
+> > > [Winning Pitch](https://github.com/umple/AcademicTeamManagement/wiki/Winning-Pitch)
+
+> > Deliverable 3
+
+> > > [Hill Charts](https://github.com/umple/AcademicTeamManagement/wiki/Hill-Charts)
+
+> > > [Scope Maps](https://github.com/umple/AcademicTeamManagement/wiki/Scope-Maps)
+
+> > > [Weekly Meetings](https://github.com/umple/AcademicTeamManagement/wiki/Weekly-Meetings)
+
+
+
+
+
