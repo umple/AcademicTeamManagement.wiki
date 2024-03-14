@@ -1,3 +1,23 @@
+## [ACADEMIC TEAM MANAGEMENT](https://github.com/umple/AcademicTeamManagement/wiki)
+
+[System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
+
+
+## DEVELOPMENT
+
+Follow links to setup for local development. 
+
+[General](https://github.com/umple/AcademicTeamManagement/blob/main/README.md)
+Contains use case overview, development environment setup, local and production building, testing, linting, and deployment.
+
+[React App](https://github.com/umple/AcademicTeamManagement/blob/main/client/README.md)
+How to get started with web application project using Create React App.
+
+[Development Environment Installation and Usage](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
+
+
+
+
 ## ARCHIVE
 
 Docs
