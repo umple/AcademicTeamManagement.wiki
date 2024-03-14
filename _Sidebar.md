@@ -1,11 +1,20 @@
 ## [ACADEMIC TEAM MANAGEMENT](https://github.com/umple/AcademicTeamManagement/wiki)
 
-[System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
+Project Management
+
+> [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Meetings)
+
+Documentation and Resources
+
+> [System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
+
+> [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
+
 
 
 ## DEVELOPMENT
 
-Follow links to setup for local development. 
+Follow links for local development.
 
 [General](https://github.com/umple/AcademicTeamManagement/blob/main/README.md)
 Contains use case overview, development environment setup, local and production building, testing, linting, and deployment.
@@ -15,12 +24,14 @@ How to get started with web application project using Create React App.
 
 [Development Environment Installation and Usage](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
 
+[Devops](https://github.com/umple/AcademicTeamManagement/wiki/Devops)
 
+[Devops Release](https://github.com/umple/AcademicTeamManagement/wiki/Devops-Release)
 
 
 ## ARCHIVE
 
-Docs
+Documentation from previous Academic Management Team group.
 
 > [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
