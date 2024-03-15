@@ -1,3 +1,17 @@
+# Mar 14, 2024
+### Things Done
+* Student search when adding students to groups can 
+* Progress made with import/export.
+* Documentation moved from codebase to wiki.
+
+### Notes
+* Get a better working system by the time the next class starts in the Fall.
+* Group IDs should be easy to refer to.
+
+### Things to Do
+* work on importing data. 
+* work on deleting/adding students.
+
 # Mar 7, 2024
 ### Things Done
 * Architecture diagram completed [here](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture).
