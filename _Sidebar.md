@@ -2,7 +2,7 @@
 
 Project Management
 
-> [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Meetings)
+> [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
 
 Documentation and Resources
 
