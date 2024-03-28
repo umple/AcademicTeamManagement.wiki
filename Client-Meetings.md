@@ -1,3 +1,22 @@
+# Mar 25, 2024
+### Things Done
+* Importing Data
+* Deleting/adding students
+* Third party service set up for health checks
+* Database diagram made
+
+### Notes
+* From the database diagram, keys are not being referenced and there are duplicate references.
+* Changes need to be made to database.
+* Umple can be used to help streamline development.
+* Students from different courses may want to form groups. Groups could be a list of students.
+
+
+### Things to Do
+* Cleanup database and key relationships.
+* Fix bugs relating to students and groups.
+* Work on presentation.
+
 # Mar 14, 2024
 ### Things Done
 * Student search when adding students to groups can 
