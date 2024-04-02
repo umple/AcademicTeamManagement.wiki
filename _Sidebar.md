@@ -10,6 +10,8 @@ Documentation and Resources
 
 > [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
+> [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
+
 
 
 ## DEVELOPMENT
