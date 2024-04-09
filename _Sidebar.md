@@ -4,6 +4,8 @@ Project Management
 
 > [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
 
+> [First Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary)
+
 Documentation and Resources
 
 > [System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
