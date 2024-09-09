@@ -1,4 +1,4 @@
-## [ACADEMIC TEAMS MANAGEMENT](https://github.com/umple/AcademicTeamManagement/wiki)
+## [ACADEMIC TEAM MANAGEMENT](https://github.com/umple/AcademicTeamManagement/wiki)
 
 Project Management
 
