@@ -1,3 +1,27 @@
+# Sep 11, 2024
+### Things Done
+* [Issue](https://github.com/umple/AcademicTeamManagement/issues?q=is%3Aissue+is%3Aclosed#:~:text=Issues%20list-,Server%20fails%20to%20start%20with%20Python%203.12%2C%20gives%20%27No%20module%20named%20pkg_resources%27,-%23351%20by%20ellaprimeau) closed and added.
+* Prof homepage changes made.
+### Notes
+* Student Homepage: Make group that student is in visible. Make it obvious.
+* Issue opened about 'Operational Authentication' error.
+### Things to Do
+* Tooltips for user guidance.
+* Complete database cleanup and push to main.
+* Refactor APIs to accommodate the new database.
+* Continued word on the prof homepage.
+
+
+# Aug 8, 2024
+### Things Done
+* Mockup made for prof homepage. Approved by client.
+
+### Notes
+* Emphasis on functionality over ui/ux changes. 
+
+### Things to Do
+* Database clean up is progressing. Not finished yet.
+
 # Mar 25, 2024
 ### Things Done
 * Importing Data
