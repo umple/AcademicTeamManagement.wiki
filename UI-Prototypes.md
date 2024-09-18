@@ -1,3 +1,22 @@
+# Student Homepage
+## Student in a group with a project v.1 18/9/2024
+![studentWmembers](https://github.com/user-attachments/assets/308f2bd5-d245-40a1-b10a-d1c7271ccf0d)
+
+## Student in no group v.1 18/9/2024
+* get rid of `common.no-members`that's more for the backend.
+* 
+![studentWnoMembers](https://github.com/user-attachments/assets/8e25611a-e560-4771-acb7-dd63145a68eb)
+
+* More states will have to added (no group found, group found, group found but no project,....)
+
+# Professor Homepage
+## Design created for professor homepage 9/8/2024
+![profHomepageDesign](https://github.com/user-attachments/assets/84dccb0b-ef86-40cd-8ec2-d86406736474)
+
+## Professor Homepage v.1 11/9/2024
+<img width="1536" alt="profHomepageInProgress" src="https://github.com/user-attachments/assets/96281547-e5c4-44be-862f-920e5e950e06">
+
+
 # 2023 login page.
 
 <img width="1440" alt="Screenshot 2024-02-20 at 5 42 50 PM" src="https://github.com/umple/AcademicTeamManagement/assets/71356150/91e97142-c9f5-43bb-a7b5-f50ead24356b">
