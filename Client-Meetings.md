@@ -1,3 +1,21 @@
+# Sep 18, 2024
+### Things Done
+* Updated Github actions workflow to version 4 [Update artifacts #352](https://github.com/umple/AcademicTeamManagement/pull/352)
+* Started [student group info section](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes#student-homepage) on student homepage.
+
+### Notes
+* Focus on making the main functionalities working with no bugs. Look for bugs!
+* Create test database to be used to find bugs.
+* Student's group information should allow different states(no group found, group found, group found but no project,....)
+### Things to Do
+* Complete database cleanup and push to main.
+* Refactor APIs to accommodate the new database.
+* Tooltips for user guidance.
+* Continued work on the prof homepage.
+* 
+
+
+
 # Sep 11, 2024
 ### Things Done
 * [Issue](https://github.com/umple/AcademicTeamManagement/issues?q=is%3Aissue+is%3Aclosed#:~:text=Issues%20list-,Server%20fails%20to%20start%20with%20Python%203.12%2C%20gives%20%27No%20module%20named%20pkg_resources%27,-%23351%20by%20ellaprimeau) closed and added.
@@ -9,7 +27,7 @@
 * Tooltips for user guidance.
 * Complete database cleanup and push to main.
 * Refactor APIs to accommodate the new database.
-* Continued word on the prof homepage.
+* Continued work on the prof homepage.
 
 
 # Aug 8, 2024
