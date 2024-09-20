@@ -59,11 +59,11 @@ Documentation from previous Academic Management Team group.
 
 > > Deliverable 1
 
-> > > [Andre Pitch](https://github.com/umple/AcademicTeamManagement/files/14567015/shape-up.pdf)
+> > > [Andre Pitch](https://github.com/umple/AcademicTeamManagement/files/14567015/shape-up.pdf) (Downloadable PDF)
 
-> > > [Caroline Pitch](https://github.com/umple/AcademicTeamManagement/files/14576564/SEG4105_Deliverable1_7691410.pdf)
+> > > [Caroline Pitch](https://github.com/umple/AcademicTeamManagement/files/14576564/SEG4105_Deliverable1_7691410.pdf) (Downloadable PDF)
 
-> > > [Laith Pitch](https://github.com/umple/AcademicTeamManagement/files/14576571/Deliverable1LaithGrira.pdf)
+> > > [Laith Pitch](https://github.com/umple/AcademicTeamManagement/files/14576571/Deliverable1LaithGrira.pdf) (Downloadable PDF)
 
 > > Deliverable 2
 
