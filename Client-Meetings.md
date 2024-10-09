@@ -1,3 +1,25 @@
+# Oct 9, 2024
+### Things Done
+* Navbar and homepages changed and moved to main.
+* Group management function, adding and deleting students, have been added,
+
+### Notes
+* 
+### Things to Do
+* Setup test database with realistic data for the client.
+* Find in the code where it gives a notification to students when they are added.
+* Client will list test cases and bring it back to us.
+
+# Oct 2, 2024
+### Things Done
+* 
+
+### Notes
+*
+### Things to Do
+* 
+
+
 # Sep 18, 2024
 ### Things Done
 * Updated Github actions workflow to version 4 [Update artifacts #352](https://github.com/umple/AcademicTeamManagement/pull/352)
