@@ -1,10 +1,27 @@
+# Oct 16, 2024
+### Things Done
+
+### Notes
+* Prioritize manual testing to identify and fix issues.
+* Keep in touch with the team frequently to stay updated on progress and issues.
+
+
+### Things to Do
+* Make the user interface more intuitive for actions like creating sections.
+* Provide better guidance when creating a new section to reduce confusion.
+* Ensure it is not necessary to assign a professor to create a section.
+* Make sections visible on the homepage, including those available for projects.
+* Implement logic to remove a group when the last student leaves it.
+* Provide the ability to hide empty groups.
+* Address the bug where groups are not being added as expected.
+* Automatically refresh the group list after changes to reflect the new state.
+
+
 # Oct 9, 2024
 ### Things Done
 * Navbar and homepages changed and moved to main.
 * Group management function, adding and deleting students, have been added,
 
-### Notes
-* 
 ### Things to Do
 * Setup test database with realistic data for the client.
 * Find in the code where it gives a notification to students when they are added.
@@ -12,12 +29,13 @@
 
 # Oct 2, 2024
 ### Things Done
-* 
+* Admin/prof/student navbar changes.
+* Tooltips added to prof main page.
+* Student view: group + project info added to homepage.
 
-### Notes
-*
+
 ### Things to Do
-* 
+* Push all changes.
 
 
 # Sep 18, 2024
