@@ -1,5 +1,25 @@
-# Oct 16, 2024
+# Oct 23, 2024
+
 ### Things Done
+* Issue identified where students in a group couldn't create another group. Tooltip added to indicate this restriction.
+* Page refreshes to immediately reflect updates after changes are made.
+
+### Notes
+* Detect inconsistencies, such as students missing from the student list or appearing incorrectly in groups.
+* Implement a feature to acknowledge the logged-in student and confirm their identity on login.
+* Add tooltips in other sections for better usability.
+* For example, guidance on the group creation form that specifies a section must be created first.
+* Implement and rigorously test this feature to move students between groups.
+* Resolve inconsistencies that appear when groups are refreshed.
+
+### Things to Do
+* **Deadline:** Target completion date is mid-November.
+* **Issue Tracking**: Use the issue tracking system rigorously to log current and future issues.
+* **Meeting with Professor:** Meeting link to be sent; next week’s meeting is tentative.
+
+
+# Oct 16, 2024
+
 
 ### Notes
 * Prioritize manual testing to identify and fix issues.
