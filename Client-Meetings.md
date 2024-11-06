@@ -1,3 +1,18 @@
+# Nov 6, 2024
+
+### Things Done
+* Several bugs were closed by the team and code was merged to main
+* The process to improve documentation was started
+
+### Notes
+* Professor expressed desire to have code freeze within the next week or two, and that we should reach out to Miguel Garzon to coordinate importing of students for the January semester.
+* Professor expressed uncertainty about how project should be maintained in the future. He expressed desire to have a total code review to determine whether he is capable of maintaining the project himself, whether he should have a single student do it, or whether there is still enough work to be done to make another capstone project. He is open to suggestions on this matter.
+
+### Things to Do
+* Prepare for code review, enhance documentation and clean orphaned code. 
+* Discuss as a team how best project should be maintained beyond code freeze and winter release.
+
+
 # Oct 23, 2024
 
 ### Things Done
