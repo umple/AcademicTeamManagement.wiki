@@ -38,3 +38,8 @@ $ pipenv install
 # Install `nodemon` globally to run the server continuously
 $ npm install nodemon -g --save
 ```
+
+## Run commands
+The three components must be started separately, using `./gradlew runFrontendLocally`, `./gradlew runBackendLocally`, and `./gradlew startMongo` respectively. **Ensure the docker service is running using `systemctl start docker.service`.**
+
+The respective run scripts are written in bash and can be found in [`./scripts`](https://github.com/umple/AcademicTeamManagement/tree/main/scripts).
