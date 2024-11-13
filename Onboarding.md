@@ -14,6 +14,8 @@ Database architecture is represented by the following diagram.
 
 Database is always stored on the local machine. In a development context, this means on the developer's machine, while in a production context, it is the virtual machine running off of a server. There is currently no way to transfer database data between machines through the app.
 
+The database refers to Azure Entra ID (previously Active Directory) ***INSERT LINK*** for login authentication in all contexts. This means that erasing the user table may cause problems for developers as it will lock them out. This can be circumvented using API calls to add users directly ***INSERT INSTRUCTIONS***. the user table is linked to Entra ID by email address.
+
 # Run Guide
 ```sh
 git clone https://github.com/umple/AcademicTeamManagement.git
