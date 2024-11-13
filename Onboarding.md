@@ -12,6 +12,8 @@ The api is located in the [`./server`](https://github.com/umple/AcademicTeamMana
 ## Database
 Database architecture is represented by the following diagram.
 
+Database is always stored on the local machine. In a development context, this means on the developer's machine, while in a production context, it is the virtual machine running off of a server. There is currently no way to transfer database data between machines through the app.
+
 # Run Guide
 ```sh
 git clone https://github.com/umple/AcademicTeamManagement.git
