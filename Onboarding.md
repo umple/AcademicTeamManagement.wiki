@@ -10,4 +10,14 @@ The api is located in the [`./server` directory.](https://github.com/umple/Acade
 ## Database
 
 # Run Guide
-bash`gitclone https://github.com/umple/AcademicTeamManagement.git`
+```sh
+git clone https://github.com/umple/AcademicTeamManagement.git
+cp .env.template .env
+```
+In `.env`, add credentials to:
+```
+MONGODB_INITDB_ROOT_USERNAME=
+MONGODB_INITDB_ROOT_PASSWORD=
+
+PRIVATE_KEY=
+```
