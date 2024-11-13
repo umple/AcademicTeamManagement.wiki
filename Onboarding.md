@@ -8,3 +8,6 @@ The api is located in the [`./server` directory.](https://github.com/umple/Acade
 ![image](https://github.com/user-attachments/assets/340d4794-49c2-438d-a338-a468176503de)
 
 ## Database
+
+# Run Guide
+bash`gitclone https://github.com/umple/AcademicTeamManagement.git`
