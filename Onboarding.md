@@ -1,0 +1,10 @@
+# Architecture Overview
+The basic system consists of 3 main components as demonstrated by the diagram above. A web front-end written in React, an API written in Python using the flask library, and a no-SQL database using mongoDB
+![image](https://github.com/user-attachments/assets/3df27f42-1f58-423c-a46b-b893e9e43f98)
+
+## Front-end Architecture
+## API architecture
+The api is located in the [`./server` directory.](https://github.com/umple/AcademicTeamManagement/tree/main/server). The path `./server/app` stores most of the code for the api, and is broken into three categories of file: entities, models, and controllers, the functions of which are demonstrated below.
+![image](https://github.com/user-attachments/assets/340d4794-49c2-438d-a338-a468176503de)
+
+## Database
