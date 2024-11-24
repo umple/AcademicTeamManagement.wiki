@@ -1,3 +1,71 @@
+# Nov 20, 2024
+
+## Things Done
+* Issue: Garzon was unable to log in to the system due to a role mismatch.
+* * Problem Details
+* * * Set up as an admin instead of a professor.
+* * * Incorrect link sent to him, leading to the wrong endpoint/sub-path.
+* * * User ID and role mismatch caused the system confusion.
+* Redirects Implemented
+* * Solution:
+* * * Created a profile for Garzon in the professor table.
+* * * Ella implemented redirects:
+* * * If a role mismatch occurs, the system checks the user’s role and redirects to the correct page.
+* * * Admins redirected back from professor pages, and vice versa.
+* Ella is finalizing this update today and will submit a pull request.
+* Onboarding Document Drafted
+* Decided to mark outdated wiki pages with a note at the top:
+* * Example: "(Historical page, don’t need to read)."
+
+## Things to Do
+* Confirm with Garzon:
+Is he able to log in successfully now?
+Has he attempted to load the data into the system?
+Priority: Job 1 – Garzon live on the system. NO MORE DELAYS.
+* Address issue with Chrome’s login prompts affecting automated testing.
+* Schedule a code review session
+* Ensure all necessary information is included for effective onboarding of new group members.
+* Redirect Feature
+* Verify and test the redirect feature once Ella’s pull request is reviewed and merged.
+* Identify and clean up any outdated content in the wiki.
+* Finalize onboarding documentation and ensure the wiki is well-organized.
+
+## Notes
+* Time is running out; prioritize critical tasks (e.g., Garzon’s login issue and data loading).
+* Explore ways to handle Chrome’s repetitive login prompts.
+* Garzon’s system access and a successful code review session are top priorities.
+* Follow up promptly with Garzon and team members to prevent delays
+
+# Nov 13, 2024
+
+## Things Done
+* Pushed the work to the repository last night.
+* Wiki Updated
+* Comprehensive onboarding kit added to the GitHub repo.
+* Sections included:
+* * Frontend architecture (React app).
+* * API architecture.
+* * Database structure.
+* * Run guide (still in progress).
+* Bug Fixes
+* Updated the repository's issues list for ongoing maintenance.
+* Dr. Garzon Contacted. Reached out to Dr. Garzon for feedback and guidance. Awaiting response.
+
+## Things to Do
+* Complete the step-by-step run guide in the wiki.
+* Assign Dr. Garzon to load the data.
+* Code Review and Inspection
+* Add comments at critical spots in the code to explain functionality (e.g., purpose of files).
+* Avoid making changes that impact the system unless necessary.
+* Prepare to assist Dr. Garzon with any crises or urgent issues related to the course.
+* Strategize tasks for the last two weeks of November, which are critical for project completion.
+* Highlight critical areas in the code with comments.
+* Ensure wiki documentation is clear and user-friendly for onboarding new group members.
+
+## Notes
+* Dr. Garzon is responsible for the course and may need urgent support for unforeseen issues.
+* Focus on tasks that do not disrupt the system's current functionality.
+
 # Nov 6, 2024
 
 ### Things Done
