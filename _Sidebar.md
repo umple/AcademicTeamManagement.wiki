@@ -26,6 +26,8 @@ Contains use case overview, development environment setup, local and production 
 [React App](https://github.com/umple/AcademicTeamManagement/blob/main/client/README.md)
 How to get started with web application project using Create React App.
 
+[Onboarding Material](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding)
+
 [Development Environment Installation and Usage](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
 
 [Devops](https://github.com/umple/AcademicTeamManagement/wiki/Devops)
