@@ -5,8 +5,6 @@ Documentation and Resources
 
 > [System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
 
-> [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
-
 
 
 ## DEVELOPMENT
