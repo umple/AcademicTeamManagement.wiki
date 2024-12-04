@@ -1,10 +1,5 @@
 ## [ACADEMIC TEAM MANAGEMENT](https://github.com/umple/AcademicTeamManagement/wiki)
 
-Project Management
-
-> [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
-
-> [First Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary)
 
 Documentation and Resources
 
@@ -37,7 +32,17 @@ How to get started with web application project using Create React App.
 
 ## ARCHIVE
 
-Documentation from previous Academic Management Team group.
+Documentation from **2024** Academic Management Team group.
+
+Project Management
+
+> [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
+
+> [First Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary)
+
+> [Second Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/Second-Semester-Summary-2024)
+
+Documentation from **2023** Academic Management Team group.
 
 > [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
