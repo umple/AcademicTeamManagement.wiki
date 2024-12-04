@@ -2,6 +2,7 @@
 
 ### Documents
 [Onboarding Material](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding)
+
 [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
 
 
