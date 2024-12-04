@@ -32,6 +32,8 @@ Documentation from **2024** Academic Management Team group.
 
 Project Management
 
+> [Wiki Home 2024](https://github.com/umple/AcademicTeamManagement/wiki/Home-2024)
+
 > [Meetings Info](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
 
 > [First Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary)
