@@ -7,8 +7,6 @@ Documentation and Resources
 
 > [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
-> [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
-
 
 
 ## DEVELOPMENT
@@ -41,6 +39,8 @@ Project Management
 > [First Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary)
 
 > [Second Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/Second-Semester-Summary-2024)
+
+> [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
 
 Documentation from **2023** Academic Management Team group.
 
