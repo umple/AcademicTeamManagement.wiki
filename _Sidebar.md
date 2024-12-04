@@ -20,7 +20,7 @@ Documentation and Resources
 
 Follow links for local development.
 
-[General](https://github.com/umple/AcademicTeamManagement/blob/main/README.md)
+[General](https://github.com/umple/AcademicTeamManagement/wiki/General)
 Contains use case overview, development environment setup, local and production building, testing, linting, and deployment.
 
 [React App](https://github.com/umple/AcademicTeamManagement/blob/main/client/README.md)
