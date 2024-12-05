@@ -77,3 +77,7 @@ $ ./gradlew composeDown
 
 #### Deployment
 See [DevOps](https://github.com/umple/AcademicTeamManagement/wiki/Devops) section for more information
+
+## Testing
+
+Refer to the [testing guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide).
