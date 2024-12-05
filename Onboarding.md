@@ -16,7 +16,16 @@ Database is always stored on the local machine. In a development context, this m
 
 The database refers to Azure Entra ID (previously Active Directory) ***INSERT LINK*** for login authentication in all contexts. This means that erasing the user table may cause problems for developers as it will lock them out. This can be circumvented using API calls to add users directly ***INSERT INSTRUCTIONS***. the user table is linked to Entra ID by email address.
 
-# Run Guide
+# Development
+
+### Prerequisites
+Make sure to have these technologies installed in your system
+
+    1. Docker
+    2. NodeJs
+    3. Python
+
+## Run Guide
 ```sh
 git clone https://github.com/umple/AcademicTeamManagement.git
 cp .env.template .env
@@ -35,6 +44,36 @@ PRIVATE_KEY=
 
 
 ## Run commands
-The three components must be started separately, using `./gradlew runFrontendLocally`, `./gradlew runBackendLocally`, and `./gradlew startMongo` respectively. **Ensure the docker service is running using `systemctl start docker.service`.**
+
+#### Locally
+
+For local development, try to build each service individually
+
+```sh
+# Build the database first
+$ ./gradlew startMongo
+
+# Build the server, make sure to add the password of the DB in the ./scripts/runBackendTests.sh file
+$ ./gradlew runBackendLocally
+
+# Build the frontend
+$ ./gradlew runFrontendLocally
+
+```
+**Ensure the docker service is running using `systemctl start docker.service`.**
 
 The respective run scripts are written in bash and can be found in [`./scripts`](https://github.com/umple/AcademicTeamManagement/tree/main/scripts).
+
+#### Production
+
+For prod development, build using all the services using docker-compose
+```sh
+# To start the app
+$ ./gradlew composeUp
+
+# To stop the app
+$ ./gradlew composeDown
+```
+
+#### Deployment
+See [DevOps](https://github.com/umple/AcademicTeamManagement/wiki/Devops) section for more information
