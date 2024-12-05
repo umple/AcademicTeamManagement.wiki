@@ -5,6 +5,7 @@ Documentation and Resources
 
 > [System Information and Architecture](https://github.com/umple/AcademicTeamManagement/wiki/System-Information-and-Architecture)
 
+> [Project Information from Client)(https://github.com/umple/AcademicTeamManagement/wiki/Project-Information-from-Client)
 
 
 ## DEVELOPMENT
