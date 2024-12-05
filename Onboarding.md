@@ -29,19 +29,10 @@ MONGODB_INITDB_ROOT_PASSWORD=
 PRIVATE_KEY=
 ```
 
-## Server Installation
-```sh
-cd server
+##Server Installation 
 
-# Install `pipenv` package manager
-$ pip install pipenv
+[Server Installation](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
 
-# Create a new virtual environment and `Pipfile`
-$ pipenv install
-
-# Install `nodemon` globally to run the server continuously
-$ npm install nodemon -g --save
-```
 
 ## Run commands
 The three components must be started separately, using `./gradlew runFrontendLocally`, `./gradlew runBackendLocally`, and `./gradlew startMongo` respectively. **Ensure the docker service is running using `systemctl start docker.service`.**
