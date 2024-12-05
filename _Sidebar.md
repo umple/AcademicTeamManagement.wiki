@@ -28,8 +28,9 @@ How to get started with web application project using Create React App.
 
 
 ## ARCHIVE
+Historical documents from previous project phases.
 
-Documentation from **2024** Academic Management Team group.
+### Documentation from **2024** Academic Management Team group.
 
 Project Management
 
@@ -43,7 +44,7 @@ Project Management
 
 > [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
 
-Documentation from **2023** Academic Management Team group.
+### Documentation from **2023** Academic Management Team group.
 
 > [Design](https://github.com/umple/AcademicTeamManagement/wiki/Design)
 
