@@ -5,6 +5,8 @@
 
 [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
 
+[Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide)
+
 
 ## Meeting Minutes
 
