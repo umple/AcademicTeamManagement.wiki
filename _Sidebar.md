@@ -18,7 +18,7 @@ MUST READ!!! Essential information to get started with the project.
 [React App](https://github.com/umple/AcademicTeamManagement/blob/main/client/README.md)
 How to get started with web application project using Create React App.
 
-[Development Environment Installation and Usage](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
+[Server](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
 
 [Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide)
 
