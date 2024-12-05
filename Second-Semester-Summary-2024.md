@@ -28,9 +28,5 @@
 
 </div></b>
 
-### Have you achieved what you planned for the first semester?
 
-
-
-### What is your plan for the second semester?
 
