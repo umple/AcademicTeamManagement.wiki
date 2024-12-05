@@ -29,9 +29,9 @@ MONGODB_INITDB_ROOT_PASSWORD=
 PRIVATE_KEY=
 ```
 
-##Server Installation 
+## Server Installation 
 
-[Server Installation](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
+[Server Guide](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
 
 
 ## Run commands
