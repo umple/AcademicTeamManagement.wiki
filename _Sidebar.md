@@ -15,9 +15,6 @@ Follow links for local development and helpful information.
 [Onboarding Material](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding)
 MUST READ!!! Essential information to get started with the project.
 
-[General](https://github.com/umple/AcademicTeamManagement/wiki/General)
-Contains use case overview, development environment setup, local and production building, testing, linting, and deployment.
-
 [React App](https://github.com/umple/AcademicTeamManagement/blob/main/client/README.md)
 How to get started with web application project using Create React App.
 
