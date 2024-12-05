@@ -42,12 +42,6 @@ Project Management
 
 > [Second Semester Summary 2024](https://github.com/umple/AcademicTeamManagement/wiki/Second-Semester-Summary-2024)
 
-> > [UI Prototypes](https://github.com/umple/AcademicTeamManagement/wiki/UI-Prototypes)
-
-> > [Onboarding](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding)
-
-> > [Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide)
-
 
 ### Documentation from **2023** Academic Management Team group.
 
