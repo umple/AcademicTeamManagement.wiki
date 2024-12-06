@@ -85,6 +85,13 @@ All | - Reviewed critical code sections | -
 <li>Enhanced UI/UX for group management and section creation.</li>
 </ul>
 </li>
+</div></b>
+
+## Future Work
+* Complete [database refactoring](https://github.com/umple/AcademicTeamManagement/tree/databaseRehab).
+* Add more test cases.
+* Continue fixing [issues](https://github.com/umple/AcademicTeamManagement/issues).
+
 
 
 
