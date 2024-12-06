@@ -28,7 +28,7 @@ How to get started with web application project using Create React App.
 
 
 ## ARCHIVE
-Historical documents from previous project phases.
+Historical documents, do not need to read.
 
 ### Documentation from **2024** Academic Management Team group.
 
