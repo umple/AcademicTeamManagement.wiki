@@ -7,6 +7,8 @@
 
 [Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide)
 
+[Meeting Notes](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
+
 
 ## Meeting Minutes
 
