@@ -16,4 +16,4 @@ The [Meetings](./Meetings.md) document contains a record of all the team and cli
 
 ## Updates
 
-The [Updates](./Updates.md) document contains the new changes to the project and the concerns that were discovered.
+The [Updates](https://github.com/umple/AcademicTeamManagement/wiki/progress-Updates) document contains the new changes to the project and the concerns that were discovered.
