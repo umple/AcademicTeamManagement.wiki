@@ -25,6 +25,11 @@ Make sure to have these technologies installed in your system
     2. NodeJs
     3. Python
 
+### Server Installation 
+
+[Server Guide](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
+
+
 ## Run Guide
 ```sh
 git clone https://github.com/umple/AcademicTeamManagement.git
@@ -37,13 +42,7 @@ MONGODB_INITDB_ROOT_PASSWORD=
 
 PRIVATE_KEY=
 ```
-
-## Server Installation 
-
-[Server Guide](https://github.com/umple/AcademicTeamManagement/blob/main/server/README.md)
-
-
-## Run commands
+### Run commands
 
 #### Locally
 
@@ -60,7 +59,7 @@ $ ./gradlew runBackendLocally
 $ ./gradlew runFrontendLocally
 
 ```
-**Ensure the docker service is running using `systemctl start docker.service`.**
+*Ensure the docker service is running using `systemctl start docker.service`.
 
 The respective run scripts are written in bash and can be found in [`./scripts`](https://github.com/umple/AcademicTeamManagement/tree/main/scripts).
 
