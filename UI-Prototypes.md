@@ -1,8 +1,12 @@
 # Student Homepage
 
-## Student in no group v.2 6/10/2024
-<img width="1440" alt="Screenshot 2024-12-04 at 12 07 13 PM" src="https://github.com/user-attachments/assets/4c027f5a-5a92-4865-98e6-56477de3a8f1">
 
+## Student in group and project v.2 6/10/2024
+![Screen_Shot_2024-12-05_at_3 29 26_PM](https://github.com/user-attachments/assets/492073d6-1315-4abc-b5e5-17fa526540b0)
+
+
+## Student in no group v.2 6/10/2024
+![Screen_Shot_2024-12-05_at_3 30 01_PM](https://github.com/user-attachments/assets/111775aa-910d-430c-8cea-625a6ca30d7f)
 
 
 ## Student in a group with a project v.1 18/9/2024
