@@ -24,6 +24,7 @@ The Academic Team Management system is a comprehensive solution for managing lar
 - Laith Grira
 - Robert Basile
 
+Historical documents from these groups can be found in the wiki's sidebar under `Archive`.
 
 ### Customer:
 - **Name**: Dr. Timothy Lethbridge  
