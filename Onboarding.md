@@ -1,3 +1,5 @@
+Last updated 06/12/2024
+
 # Architecture Overview
 The basic system consists of 3 main components as demonstrated by the diagram above. A web front-end written in React, an API written in Python using the flask library, and a no-SQL database using mongoDB
 ![image](https://github.com/user-attachments/assets/3df27f42-1f58-423c-a46b-b893e9e43f98)
