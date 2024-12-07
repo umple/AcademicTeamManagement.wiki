@@ -1,13 +1,18 @@
 # Summary of Fall Semester 2024
 
 ### Documents
-[Onboarding Material](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding)
+[Onboarding Material](https://github.com/umple/AcademicTeamManagement/wiki/Onboarding) Necessary material to know when working on this project.
 
-[UI Improvements](https://github.com/umple/AcademicTeamManagement/wiki/UI-Improvements)
+[UI Improvements](https://github.com/umple/AcademicTeamManagement/wiki/UI-Improvements) Documented ui prototypes showed to customer.
 
-[Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide)
+[Testing Guide](https://github.com/umple/AcademicTeamManagement/wiki/Testing-Guide) Comprehensive guide for testing.
 
-[Meeting Notes](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings)
+[Meeting Notes](https://github.com/umple/AcademicTeamManagement/wiki/Client-Meetings) Meeting notes with client.
+
+[First Semester Summary](https://github.com/umple/AcademicTeamManagement/wiki/First-Semester-Summary) Work done in the previous semester can be found here.
+
+README files have been added to folders where the client needed clarification when we did a final code review. Comments were added at critical points in the code.
+
 
 ## Meeting Minutes
 
