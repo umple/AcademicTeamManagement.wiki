@@ -94,7 +94,7 @@ All | - Reviewed critical code sections | -
 
 ## Future Work
 * Complete [database refactoring](https://github.com/umple/AcademicTeamManagement/tree/databaseRehab). With the time that we had, we were unfortunately unable to complete a database refactoring. 
-* Add more test cases.
+* Add more test cases. Local tests were done and can found in these branches [component-tests](https://github.com/umple/AcademicTeamManagement/tree/component-tests) and [backend-tests](https://github.com/umple/AcademicTeamManagement/tree/backend-tests).
 * Continue fixing [issues](https://github.com/umple/AcademicTeamManagement/issues).
 
 ### Final Achievements
