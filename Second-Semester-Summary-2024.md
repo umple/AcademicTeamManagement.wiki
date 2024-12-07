@@ -92,6 +92,44 @@ All | - Reviewed critical code sections | -
 * Add more test cases.
 * Continue fixing [issues](https://github.com/umple/AcademicTeamManagement/issues).
 
+### Final Achievements
+
+Our team successfully developed the **Academic Team Management** application, delivering the following key functionalities:  
+
+- **Student Management**: Enabled professors and administrators to import student lists, manage groups, and handle project assignments seamlessly.  
+- **Role-Based Access**: Improved the user experience with role-specific dashboards, navigation, and redirects.  
+- **Enhanced Usability**: Added tooltips, visual indicators, and auto-refreshing lists for better navigation and interactivity.  
+- **Data Integrity**: Addressed inconsistencies in group and student data, ensuring accurate records and streamlined operations.  
+- **Comprehensive Documentation**: Delivered a detailed onboarding guide, updated the wiki, and provided clear instructions for future maintainers.  
+- **Automation and Testing**: Implemented GitHub Actions for automated testing, and created robust unit and end-to-end test suites for quality assurance.  
+
+### Deployment and Handover Plans
+
+To ensure a smooth deployment and transition:  
+
+1. **Deployment**:
+   - The application will be hosted on Docker, with all services (frontend, backend, and database) running in isolated containers.
+   - Final testing has been completed on local environments.
+   - Deployment scripts are included in the repository for easy setup by new users.  
+
+2. **Handover**:
+   - **Documentation**: All necessary information is available in the wiki, including architecture details, a step-by-step run guide, and troubleshooting FAQs.  
+   - **Code Comments**: Critical parts of the code have been annotated to explain their purpose and logic.  
+   - **Support Period**: Our team will be available for the next month to assist with any urgent issues or queries.  
+
+3. **Future Maintenance**:
+   - Suggestions for regular database backups and periodic code reviews have been documented.
+   - A list of known [issues and feature enhancement](https://github.com/umple/AcademicTeamManagement/issues) ideas has been handed over to the professor.
+
+### Lessons Learned
+
+Throughout the project, our team gained valuable insights and overcame several challenges:  
+
+- **Team Coordination**: Balancing individual contributions with collaborative efforts taught us the importance of regular communication. 
+- **Adaptability**: Addressing unexpected issues, such as login role mismatches and Chrome prompt bugs, improved our problem-solving skills.  
+- **User-Centered Design**: Incorporating feedback from the professor and focusing on usability helped us create a more intuitive and functional application.  
+- **Documentation Discipline**: Maintaining up-to-date documentation during the project ensured a smoother handover and better knowledge transfer.  
+- **Technical Growth**: Working with technologies like React, Flask, MongoDB, Docker, and GitHub Actions deepened our understanding of modern development practices.  
 
 
 
