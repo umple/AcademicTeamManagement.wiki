@@ -19,7 +19,7 @@ README files have been added to folders where the client needed clarification wh
 <b style="font-weight:normal;" id="docs-internal-guid-554896c0-7fff-036d-1163-b6340423e9db"><div dir="ltr" style="margin-left:0pt;" align="left">
   | Client | TA
 -- | -- | --
-Meeting Minutes | 550 ~ 60 mins/meeting | 15 ~ 15 mins/meeting
+Meeting Minutes | 180 ~ 20 mins/meeting | 15 ~ 15 mins/meeting
 
 </div><br /></b>
 
@@ -30,7 +30,7 @@ Name | Contributions | Hours Worked
 -- | -- | --
 Ella | - Started step-by-step run guide  - Added redirects for role-based pages  - Completed onboarding document  - Fixed app crashing issue - Started refining database schema | 120 hours
 Fatemeh | - Updated professor homepage  - Added tooltips for user guidance  - Navbar and homepage updates for different user roles  - Enhanced group list refresh functionality  - Fixed inconsistencies in group/student data  - Bulk action functionality | 120 hours
-Tiana | - Made group and project info visible for students  - Improved GitHub Actions, added artifacts, and developed student group info on the homepage  - Marked outdated wiki pages  - Completed onboarding document | 120 hours
+Tiana | - Made group and project info visible for students  - Improved GitHub Actions, added artifacts, and developed student group info on the homepage  - Marked outdated wiki pages  - Completed onboarding document - Second Semester Summary | 120 hours
 All | - Reviewed critical code sections | -
 
 
@@ -93,7 +93,7 @@ All | - Reviewed critical code sections | -
 </div></b>
 
 ## Future Work
-* Complete [database refactoring](https://github.com/umple/AcademicTeamManagement/tree/databaseRehab).
+* Complete [database refactoring](https://github.com/umple/AcademicTeamManagement/tree/databaseRehab). With the time that we had, we were unfortunately unable to complete a database refactoring. 
 * Add more test cases.
 * Continue fixing [issues](https://github.com/umple/AcademicTeamManagement/issues).
 
