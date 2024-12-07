@@ -20,6 +20,7 @@ README files have been added to folders where the client needed clarification wh
   | Client | TA
 -- | -- | --
 Meeting Minutes | 180 ~ 20 mins/meeting | 15 ~ 15 mins/meeting
+Final Code Review | 180 mins | --
 
 </div><br /></b>
 
